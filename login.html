@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Login 💖</title>
+<style>
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#ffe5ec;
+  font-family:Poppins;
+}
+
+.box{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  width:300px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:none;
+  background:#f5f5f5;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#ff4f87;
+  color:white;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Admin Login 💖</h2>
+
+<input id="pass" type="password" placeholder="Enter password">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+<script>
+
+function login(){
+
+let pass=document.getElementById("pass").value;
+
+if(pass==="sadaf"){
+
+localStorage.setItem("admin","true");
+
+window.location.href="admin.html";
+
+}else{
+
+alert("Wrong Password 💔");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
